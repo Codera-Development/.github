@@ -1,70 +1,79 @@
-<div align="center">
+<a href="https://codera-studio.dev"><img src="https://raw.githubusercontent.com/Codera-Development/.github/main/profile/assets/banner.png" alt="Codera Studio: bots, web apps and CRMs, built to order" width="100%"></a>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:D9805F,100:7A3E2A&height=180&section=header&text=Codera%20Development&fontColor=ffffff&fontSize=46&fontAlignY=38&desc=IT-%D1%81%D1%82%D1%83%D0%B4%D0%B8%D1%8F%20%D1%80%D0%B0%D0%B7%D1%80%D0%B0%D0%B1%D0%BE%D1%82%D0%BA%D0%B8&descAlignY=60&descSize=18" width="100%"/>
+We are Codera Studio, a small development team. We write Telegram and MAX bots, Telegram mini apps, websites, CRMs, SaaS products, desktop apps and XenForo add-ons for our clients. The price and deadline are agreed in writing before work starts. When the project is done, we deploy it to the client's own server and hand over the full source code.
 
-### Разрабатываем сайты, веб-приложения, ботов и софт для бизнеса
+<p>
+  <a href="https://codera-studio.dev"><b>codera-studio.dev</b></a>
+  &nbsp;·&nbsp;
+  <a href="https://t.me/codera_dev">Telegram channel</a>
+</p>
 
-<a href="https://codera-studio.dev"><img src="https://img.shields.io/badge/codera--studio.dev-D9805F?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Website"/></a>
+## Work
 
-</div>
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <img src="https://raw.githubusercontent.com/Codera-Development/.github/main/profile/assets/case-rg-panel.webp" alt="Rodina Guard moderation panel" width="100%">
+      <h3>Rodina Guard</h3>
+      Moderation platform for the Discord servers and VK chats of Arizona Games and Rodina, used by more than 50,000 people. A CRM for moderators with a full action log, plus a bot that works inside VK chats.
+      <br><br>
+      <sub>NestJS · Vue · Fastify · MongoDB · discord.js · vk-io</sub>
+    </td>
+    <td width="50%" valign="top">
+      <img src="https://raw.githubusercontent.com/Codera-Development/.github/main/profile/assets/case-funpay.webp" alt="FunPay Launcher desktop app" width="100%">
+      <h3>FunPay Launcher</h3>
+      Sales automation for sellers on FunPay: a Windows app, a cloud version and a website with a personal account.
+      <br><br>
+      <sub>Rust · Tauri · React · TypeScript · Fastify · MongoDB</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <img src="https://raw.githubusercontent.com/Codera-Development/.github/main/profile/assets/case-mirage.webp" alt="Mirage RP Telegram bot and mini app" width="100%">
+      <h3>Mirage RP</h3>
+      A program for video creators that lives entirely in Telegram: a bot, a mini app and an admin panel for the project team.
+      <br><br>
+      <sub>TypeScript · grammY · Fastify · React · PostgreSQL</sub>
+    </td>
+    <td width="50%" valign="top">
+      <img src="https://raw.githubusercontent.com/Codera-Development/.github/main/profile/assets/case-rg-forum.webp" alt="Rodina Guard forum on XenForo" width="100%">
+      <h3>Rodina Guard forum</h3>
+      A XenForo 2.3 forum for the same moderation community. We have been building its style and every one of its plugins since 2023.
+      <br><br>
+      <sub>XenForo 2.3 · PHP · MySQL · LESS · JavaScript</sub>
+    </td>
+  </tr>
+</table>
 
----
+## What we build
 
-## 💼 Что мы делаем
+**Bots** for Telegram and MAX, including one bot that serves both messengers from a shared database. Payments, catalogs, mailings and an admin panel inside the bot.<br>
+**Mini apps** in Telegram: shops, personal accounts, payments.<br>
+**Websites**, from one-page landings to catalogs with search and a control panel.<br>
+**CRMs and admin panels** with roles, action history and reports.<br>
+**SaaS products** with accounts, plans, an API and a desktop client.<br>
+**XenForo** add-ons, styles and templates.<br>
+**Existing projects**: we read the code, fix what is broken and add features.
 
-| | Направление | Описание |
-|:-:|---|---|
-| 🌐 | **Сайты** | Лендинги, корпоративные сайты, интернет-магазины |
-| ⚙️ | **Веб-приложения** | Личные кабинеты, CRM, админ-панели, внутренние сервисы |
-| 🤖 | **Боты** | Discord, VK, Telegram: автоматизация, модерация, продажи |
-| 📱 | **Мобильные и десктоп-приложения** | iOS, Android, Windows |
-| 🧩 | **Софт для бизнеса** | Интеграции, автоматизация процессов, API |
+## Stack
 
-## 🛠 Технологии
+**Languages**: TypeScript, JavaScript, PHP, Python, Go, Rust, Kotlin, SQL<br>
+**Backend**: Node.js, NestJS, Fastify, grammY, discord.js, vk-io<br>
+**Frontend**: React, Vue, Vite, Tailwind, Three.js<br>
+**Desktop**: Tauri, Electron<br>
+**Data and infrastructure**: PostgreSQL, MongoDB, Redis, Docker, Nginx<br>
+**Forums**: XenForo 2
 
-<div align="center">
+## Open source
 
-**Frontend**<br/>
-<img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript"/>
-<img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React"/>
-<img src="https://img.shields.io/badge/Vue-4FC08D?style=for-the-badge&logo=vuedotjs&logoColor=white" alt="Vue"/>
+Client code stays with the client, so most of our work is private. These are public:
 
-**Backend**<br/>
-<img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Node.js"/>
-<img src="https://img.shields.io/badge/NestJS-E0234E?style=for-the-badge&logo=nestjs&logoColor=white" alt="NestJS"/>
-<img src="https://img.shields.io/badge/Go-00ADD8?style=for-the-badge&logo=go&logoColor=white" alt="Go"/>
-<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python"/>
-<img src="https://img.shields.io/badge/C%23-512BD4?style=for-the-badge&logo=dotnet&logoColor=white" alt="C#"/>
-<img src="https://img.shields.io/badge/Rust-000000?style=for-the-badge&logo=rust&logoColor=white" alt="Rust"/>
+| Repository | |
+|---|---|
+| [nt-xenforo-phpstorm](https://github.com/mityakuss/nt-xenforo-phpstorm) | PhpStorm plugin for XenForo 2 add-on and style development |
+| [nt-server-online](https://github.com/mityakuss/nt-server-online) | Game server online widget for XenForo 2.3: CS, Minecraft, SA-MP, MTA, FiveM |
+| [nt-new-year](https://github.com/mityakuss/nt-new-year) | New Year decorations for XenForo 2.3 |
 
-**Mobile**<br/>
-<img src="https://img.shields.io/badge/Swift-F05138?style=for-the-badge&logo=swift&logoColor=white" alt="Swift"/>
-<img src="https://img.shields.io/badge/Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white" alt="Kotlin"/>
+<br>
 
-**Данные и инфраструктура**<br/>
-<img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL"/>
-<img src="https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white" alt="Redis"/>
-<img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker"/>
-<img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" alt="Linux"/>
-
-</div>
-
-## 🤝 Как мы работаем
-
-1. **Обсуждение**: разбираем задачу и цели проекта
-2. **ТЗ и оценка**: фиксируем объём, сроки и стоимость
-3. **Разработка**: регулярно показываем промежуточные результаты
-4. **Запуск**: деплой, тестирование и передача проекта
-5. **Поддержка**: сопровождаем и развиваем после релиза
-
-## 📫 Связаться с нами
-
-<div align="center">
-
-Хотите обсудить проект? Пишите через сайт:
-
-**[codera-studio.dev](https://codera-studio.dev)**
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:7A3E2A,100:D9805F&height=100&section=footer" width="100%"/>
-
-</div>
+<sub>Have a project in mind? Tell us about it at <a href="https://codera-studio.dev">codera-studio.dev</a>. We reply within a day.</sub>
